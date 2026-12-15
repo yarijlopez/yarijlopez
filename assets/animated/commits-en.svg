@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="896" height="276" viewBox="0 0 896 276" role="img" aria-labelledby="name description">
 <title id="name">Public commits by active day</title>
-<desc id="description">2026-10-01 · 6, 2026-10-03 · 1, 2026-11-03 · 1, 2026-11-11 · 5, 2026-12-09 · 1, 2026-12-14 · 1, 2026-12-15 · 1</desc>
+<desc id="description">2026-10-01 · 6, 2026-10-03 · 1, 2026-11-03 · 1, 2026-11-11 · 5, 2026-12-09 · 1, 2026-12-14 · 1, 2026-12-15 · 2</desc>
 <style>
   @media (prefers-reduced-motion: no-preference){
     .block{animation:lift .96s cubic-bezier(.32,0,.22,1) both}
@@ -350,11 +350,17 @@
           <path class="glint" style="animation-delay:3290ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
         </g>
       </g>
+<g transform="translate(0 -21)">
+        <g class="block" style="animation-delay:3146ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:3366ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
       </g>
-      <g transform="translate(0 -53)">
+      </g>
+      <g transform="translate(0 -74)">
         <path d="M0 6V15" stroke="#8dcbed" stroke-width="1" />
-        <g class="readout" style="animation-delay:3366ms">
-          <text fill="#daf5ff" font-size="21" font-weight="600">1</text>
+        <g class="readout" style="animation-delay:3442ms">
+          <text fill="#daf5ff" font-size="21" font-weight="600">2</text>
         </g>
       </g>
       <path stroke="#5287ab" d="M0 27v7"/>

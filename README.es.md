@@ -113,11 +113,11 @@ Para que el equipo pudiera planificar entregas y registrar horas, creé un panel
 ## <img src="./assets/animated/title-commits-es.svg" alt="Actividad de commits">
 
 <!-- commit-activity:start -->
-**[16 commits públicos ↗︎](https://github.com/search?q=author%3Ayarijlopez%20is%3Apublic%20author-date%3A2026-10-01..2026-12-15&type=commits)** · 7 días con actividad · 1 oct 2026 – 15 dic 2026
+**[17 commits públicos ↗︎](https://github.com/search?q=author%3Ayarijlopez%20is%3Apublic%20author-date%3A2026-10-01..2026-12-15&type=commits)** · 7 días con actividad · 1 oct 2026 – 15 dic 2026
 
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/animated/commits-mobile-es.svg">
-  <img width="100%" loading="lazy" src="./assets/animated/commits-es.svg" alt="Cada bloque representa un commit. 1 oct 2026 — 6 commits · 3 oct 2026 — 1 commit · 3 nov 2026 — 1 commit · 11 nov 2026 — 5 commits · 9 dic 2026 — 1 commit · 14 dic 2026 — 1 commit · 15 dic 2026 — 1 commit.">
+  <img width="100%" loading="lazy" src="./assets/animated/commits-es.svg" alt="Cada bloque representa un commit. 1 oct 2026 — 6 commits · 3 oct 2026 — 1 commit · 3 nov 2026 — 1 commit · 11 nov 2026 — 5 commits · 9 dic 2026 — 1 commit · 14 dic 2026 — 1 commit · 15 dic 2026 — 2 commits.">
 </picture>
 <!-- commit-activity:end -->
 
