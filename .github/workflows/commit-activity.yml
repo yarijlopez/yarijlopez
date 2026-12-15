@@ -1,0 +1,43 @@
+name: Actividad de commits
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '3-58/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-public-commits
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'yarijlopez/yarijlopez' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Actualizar las dos versiones del perfil
+        run: node scripts/update-activity.mjs
+
+      - name: Guardar solo si cambió la actividad
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- README.md README.es.md assets/animated/commits-{en,es,mobile-en,mobile-es}.svg
+          if git diff --cached --quiet; then
+            echo "Sin cambios en la actividad pública."
+            exit 0
+          fi
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "chore: actualizar actividad de commits públicos"
+          git push origin HEAD:main

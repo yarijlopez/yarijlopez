@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 440 276" width="440" height="276" fill="none">
+  <title>FINCORE</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .lift { animation: lift 4.8s cubic-bezier(.45,0,.22,1) both }
+      .sheet { animation: separate 4.8s ease-in-out both }
+      .scanner { animation: scan 4.8s ease-in-out both }
+      .confirmed { animation: check .62s ease-out both }
+      .spark { animation: glint 4.8s ease-in-out both }
+    }
+    @keyframes lift { 0%,100% {transform:translateY(0)} 34%,56% {transform:translateY(-23px)} }
+    @keyframes separate { 0%,100% {transform:translateY(0)} 45% {transform:translateY(-9px)} }
+    @keyframes scan {
+      0%,17% {opacity:0; transform:translateY(-10px)}
+      25% {opacity:1}
+      69% {opacity:1}
+      78%,100% {opacity:0; transform:translateY(118px)}
+    }
+    @keyframes check { 0% {stroke-dashoffset:24;opacity:.08} 100% {stroke-dashoffset:0;opacity:1} }
+    @keyframes glint { 0%,100%{opacity:.25} 50%{opacity:1} }
+  </style>
+  <defs>
+    <radialGradient id="night"><stop stop-color="#153955"/><stop offset="1" stop-color="#07111d"/></radialGradient>
+    <radialGradient id="halo"><stop stop-color="#a5e2ff" stop-opacity=".72"/><stop offset="1" stop-color="#5ecaff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glass" x1="0" y1=".1" x2="1" y2=".6">
+      <stop stop-color="#265573"/><stop offset=".29" stop-color="#102942"/><stop offset=".78" stop-color="#1a425e"/><stop offset="1" stop-color="#4982a0"/>
+    </linearGradient>
+    <linearGradient id="bevel"><stop stop-color="#316883"/><stop offset=".28" stop-color="#d2f7ff"/><stop offset=".32" stop-color="#497f9e"/><stop offset=".87" stop-color="#86d8ff"/><stop offset="1" stop-color="#d9f6ff"/></linearGradient>
+    <linearGradient id="scan" x2="0" y2="1"><stop stop-color="#a5e2ff" stop-opacity="0"/><stop offset="1" stop-color="#91e8ff" stop-opacity=".6"/></linearGradient>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="58" height="28">
+      <path d="M0 14 29 0 58 14 29 28Z" stroke="#7cc8eb" stroke-opacity=".105" stroke-width=".8"/>
+    </pattern>
+    <pattern id="rules" patternUnits="userSpaceOnUse" width="256" height="20">
+      <path d="M0 19H256" stroke="#96c8df" opacity=".46"/>
+    </pattern>
+    <g id="ledger" stroke-linejoin="round">
+      <rect y="6" width="264" height="156" rx="5" fill="#07182c" stroke="url(#bevel)" stroke-width="2"/>
+      <rect y="3" width="264" height="156" rx="5" stroke="#66abcd" stroke-width="2" fill="#2a5972"/>
+      <rect width="264" height="156" rx="5" fill="url(#glass)" stroke="url(#bevel)" stroke-width="2"/>
+      <rect x="6" y="6" width="252" height="144" rx="2" stroke="#bde6fc" stroke-width=".9" opacity=".6"/>
+      <path d="M30 6V150M30 37H258 M139 37V150 M188 37V150 M225 37V150" stroke="#99cbe2" opacity=".65"/>
+      <path d="M30 37H258V150H30Z" fill="url(#rules)"/>
+      <g fill="#071420" stroke="#b2d8eb"><circle cx="18" cy="27" r="4"/><circle cx="18" cy="78" r="4"/><circle cx="18" cy="129" r="4"/></g>
+      <path d="M44 18H116 M44 25H87 M219 22H245" stroke="#d9f7ff" stroke-width="4"/>
+      <path d="M43 49h59m45 0h29m21 0h20 M43 69h39m65 0h23m25 0h16 M43 89h48m56 0h27m27 0h14 M43 109h80m24 0h15m36 0h19 M43 129h55m50 0h28m22 0h19" stroke="#a8d8ed" stroke-width="3.1"/>
+    </g>
+    <path id="tick" d="M234 49l5 5 10-11"/>
+    <clipPath id="rows"><rect x="31" y="37" width="226" height="112"/></clipPath>
+  </defs>
+  <rect width="440" height="276" rx="17" fill="url(#night)"/>
+  <rect width="440" height="276" rx="17" fill="url(#grid)"/>
+  <path d="M18 23h10m-5-5v10m389-5h10m-5-5v10M18 253h10m-5-5v10m389-5h10m-5-5v10" stroke="#82bfde" opacity=".56"/>
+  <path d="M58 98V190L308 115V31M126 174V255L383 175V88" stroke="#a5e2ff" stroke-dasharray="2 6" opacity=".65"/>
+  <ellipse cx="221" cy="194" rx="161" ry="69" fill="url(#halo)" opacity=".36"/>
+  <g transform="matrix(.96 -.29 .445 .43 58 108)">
+    <use xlink:href="#ledger" transform="translate(-63 136)" opacity=".55"/>
+    <use xlink:href="#ledger" transform="translate(-47 102)" opacity=".77"/>
+  </g>
+  <g class="sheet">
+    <g transform="matrix(.96 -.29 .445 .43 58 108)">
+      <use xlink:href="#ledger" transform="translate(-31 68)" opacity=".9"/>
+      <use xlink:href="#ledger" transform="translate(-15 34)"/>
+    </g>
+  </g>
+  <g class="lift">
+    <g transform="matrix(.96 -.29 .445 .43 58 108)">
+      <use xlink:href="#ledger"/>
+      <g clip-path="url(#rows)">
+        <g class="scanner" opacity="0"><path d="M30 2H258V40H30Z" fill="url(#scan)"/><path d="M30 40H258" stroke="#e2fcff" stroke-width="4"/></g>
+      </g>
+      <g stroke="#c3ffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" stroke-dasharray="24">
+        <use class="confirmed" xlink:href="#tick" style="animation-delay:1.38s"/>
+        <use class="confirmed" xlink:href="#tick" y="20" style="animation-delay:1.84s"/>
+        <use class="confirmed" xlink:href="#tick" y="40" style="animation-delay:2.22s"/>
+        <use class="confirmed" xlink:href="#tick" y="60" style="animation-delay:2.58s"/>
+        <use class="confirmed" xlink:href="#tick" y="80" style="animation-delay:2.99s"/>
+      </g>
+    </g>
+    <g class="spark"><circle cx="132" cy="176" r="30" fill="url(#halo)"/><circle cx="132" cy="176" r="2.5" fill="#f5ffff"/></g>
+  </g>
+</svg>

@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="212" viewBox="0 0 360 212" role="img" aria-labelledby="name description">
+<title id="name">Public commits by active day</title>
+<desc id="description">2026-10-01 · 6, 2026-10-03 · 1, 2026-11-03 · 1, 2026-11-11 · 5, 2026-12-09 · 1, 2026-12-14 · 1, 2026-12-15 · 1</desc>
+<style>
+  @media (prefers-reduced-motion: no-preference){
+    .block{animation:lift .96s cubic-bezier(.32,0,.22,1) both}
+    .glint{animation:lit .87s ease-out both}
+    .ring{animation:pulse 1.06s ease-out both}
+    .readout{animation:focus .78s ease-out both}
+    .beam{animation:beam 3.7s .11s linear both}
+    .stream{animation:stream 4.8s ease-in-out both}
+    .dust{animation:drift 4.78s ease-in-out both}
+  }
+  #still:target~g *{animation:none}
+  @keyframes lift{0%{transform:translateY(0);opacity:.82}40%{transform:translateY(-8px);opacity:1}100%{transform:translateY(0);opacity:1}}
+  @keyframes lit{0%,100%{opacity:0}30%{opacity:.87}}
+  @keyframes pulse{0%{transform:scale(.68);opacity:0}30%{opacity:.88}100%{transform:scale(1.5);opacity:0}}
+  @keyframes focus{0%,100%{transform:translateY(0)}38%{transform:translateY(-4px)}}
+  @keyframes beam{0%{transform:translateX(-64px);opacity:0}9%,91%{opacity:1}100%{transform:translateX(424px);opacity:0}}
+  @keyframes stream{0%{stroke-dashoffset:22;opacity:0}15%,85%{opacity:.76}100%{stroke-dashoffset:-104;opacity:0}}
+  @keyframes drift{0%,100%{opacity:.72;transform:translateY(0)}55%{opacity:1;transform:translateY(-4px)}}
+</style>
+<defs>
+  <radialGradient id="space" cx=".49" cy=".61" r=".68"><stop stop-color="#112e47"/><stop offset=".56" stop-color="#091928"/><stop offset="1" stop-color="#040b14"/></radialGradient>
+  <radialGradient id="aura"><stop stop-color="#b7f6ff"/><stop offset=".25" stop-color="#5dd0ff" stop-opacity=".53"/><stop offset="1" stop-color="#2182d9" stop-opacity="0"/></radialGradient>
+  <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  <mask id="fade"><rect y="57" width="360" height="124" fill="url(#floor)"/></mask>
+  <pattern id="mesh" width="84" height="32" patternUnits="userSpaceOnUse"><path d="M0 0L84 32M0 32L84 0" fill="none" stroke="#7bb6da" stroke-width=".55"/></pattern>
+  <pattern id="etch" width="14" height="5.3" patternUnits="userSpaceOnUse"><path d="M0 0L14 5.3M0 5.3L14 0" stroke="#c3f2ff" stroke-width=".55" fill="none"/></pattern>
+  <linearGradient id="top" x2=".98" y2=".37"><stop stop-color="#1a5079"/><stop offset=".66" stop-color="#4d99bf"/><stop offset="1" stop-color="#c6f6ff"/></linearGradient>
+  <linearGradient id="left"><stop stop-color="#5289a8"/><stop offset=".23" stop-color="#214d70"/><stop offset=".9" stop-color="#0c2237"/><stop offset="1" stop-color="#34688f"/></linearGradient>
+  <linearGradient id="right"><stop stop-color="#4faad0"/><stop offset=".5" stop-color="#2b6386"/><stop offset="1" stop-color="#87dcff"/></linearGradient>
+  <linearGradient id="ray" gradientUnits="userSpaceOnUse" x1="-88" x2="0"><stop stop-color="#60cfff" stop-opacity="0"/><stop offset=".94" stop-color="#acfbff"/><stop offset="1" stop-color="white"/></linearGradient>
+  <g id="ice" stroke-linejoin="round">
+    <path d="M-37-17V-1L0 13V-3Z" fill="url(#left)" stroke="#77bfe9"/>
+    <path d="M0-3V13L37-1V-17Z" fill="url(#right)" stroke="#b4edff"/>
+    <path d="M-37-17L0-31 37-17 0-3Z" fill="url(#top)" stroke="#c5f4ff" stroke-width="1.35"/>
+    <path d="M-35-17L0-30 35-17 0-4Z" fill="url(#etch)" opacity=".57"/>
+    <path d="M-32-17L0-29 32-17 0-5Z" stroke="#ddfaff" stroke-width=".7" fill="none" opacity=".67"/>
+    <path d="M-35-4L0 9 35-4M-36-14L0 0 36-14" fill="none" stroke="#93e2ff" opacity=".58" stroke-width=".85"/>
+    <path d="M7-6L37-17V-12" stroke="#f0feff" fill="none" stroke-width="1.6"/>
+    <path d="M-32-12L-32-3M-29-11V-2M-26-10V-1" stroke="#9fdaff" opacity=".52"/>
+  </g>
+  <clipPath id="panel"><rect width="360" height="212" rx="12"/></clipPath>
+</defs>
+<g id="still"/>
+<g clip-path="url(#panel)" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" text-anchor="middle">
+  <rect width="360" height="212" fill="url(#space)"/>
+  <g class="dust" fill="#c3eefe"><circle cx="0.26" cy="29.13" r="0.4" opacity="0.49"/>
+<circle cx="197.05" cy="45.4" r="0.43" opacity="0.21"/>
+<circle cx="62.84" cy="115.8" r="0.66" opacity="0.31"/>
+<circle cx="100.72" cy="26.9" r="1.24" opacity="0.28"/>
+<circle cx="150.08" cy="89.49" r="0.65" opacity="0.26"/>
+<circle cx="297.43" cy="108.73" r="0.82" opacity="0.43"/>
+<circle cx="249.67" cy="0.55" r="0.54" opacity="0.58"/>
+<circle cx="247.66" cy="26.34" r="0.65" opacity="0.62"/>
+<circle cx="146.93" cy="51.77" r="0.47" opacity="0.42"/>
+<circle cx="300.74" cy="43.27" r="0.38" opacity="0.67"/>
+<circle cx="350.86" cy="47.15" r="0.39" opacity="0.17"/>
+<circle cx="212.84" cy="94.97" r="0.76" opacity="0.29"/>
+<circle cx="130.33" cy="73.28" r="0.4" opacity="0.37"/>
+<circle cx="40.69" cy="70.79" r="0.45" opacity="0.4"/>
+<circle cx="88.6" cy="60.25" r="0.54" opacity="0.48"/>
+<circle cx="47.79" cy="115.08" r="0.38" opacity="0.5"/>
+<circle cx="272.78" cy="117.48" r="0.78" opacity="0.38"/>
+<circle cx="51.15" cy="107.33" r="0.55" opacity="0.53"/>
+<circle cx="276.7" cy="123.13" r="0.4" opacity="0.24"/>
+<circle cx="184.01" cy="82.23" r="0.9" opacity="0.48"/>
+<circle cx="355.32" cy="82.37" r="0.48" opacity="0.15"/>
+<circle cx="268.91" cy="68.44" r="0.48" opacity="0.39"/>
+<circle cx="341.85" cy="79.65" r="0.68" opacity="0.4"/>
+<circle cx="231.99" cy="91.81" r="1.25" opacity="0.51"/>
+<circle cx="116.46" cy="32.56" r="0.38" opacity="0.48"/>
+<circle cx="348.94" cy="64.54" r="0.72" opacity="0.46"/>
+<circle cx="106.54" cy="20.49" r="0.61" opacity="0.18"/>
+<circle cx="253.38" cy="44.83" r="0.95" opacity="0.46"/>
+<circle cx="207.47" cy="104.82" r="0.38" opacity="0.31"/>
+<circle cx="309.02" cy="98.24" r="0.48" opacity="0.21"/>
+<circle cx="166.36" cy="67.09" r="0.4" opacity="0.43"/>
+<circle cx="179.82" cy="1.65" r="0.39" opacity="0.31"/>
+<circle cx="296.4" cy="66.4" r="0.49" opacity="0.49"/>
+<circle cx="353.22" cy="45.65" r="1.02" opacity="0.17"/>
+<circle cx="171.33" cy="90.07" r="0.59" opacity="0.48"/>
+<circle cx="316.84" cy="106.63" r="0.73" opacity="0.56"/>
+<circle cx="161.05" cy="1.91" r="0.39" opacity="0.43"/>
+<circle cx="161.19" cy="53.98" r="0.38" opacity="0.35"/>
+<circle cx="259.51" cy="72.18" r="0.69" opacity="0.42"/>
+<circle cx="282.32" cy="70.82" r="0.88" opacity="0.51"/></g>
+  <g stroke="#71b6db" stroke-width=".82" fill="none"><path d="M-2 46.52 C61.2 16.72 88.2 153.36 147.6 91.58 S223.2 135.19 270 71.23 S334.8 61.05 362 34.16" opacity="0.2"/>
+<path d="M-2 47.62 C61.2 21.61 88.2 147.04 147.6 90.62 S223.2 135.68 270 69.39 S334.8 65.83 362 35.69" opacity="0.19"/>
+<path d="M-2 48.73 C61.2 26.51 88.2 140.73 147.6 89.66 S223.2 136.18 270 67.55 S334.8 70.61 362 37.22" opacity="0.18"/>
+<path d="M-2 49.84 C61.2 31.41 88.2 134.42 147.6 88.71 S223.2 136.68 270 65.72 S334.8 75.4 362 38.75" opacity="0.17"/>
+<path d="M-2 50.95 C61.2 36.3 88.2 128.11 147.6 87.75 S223.2 137.17 270 63.88 S334.8 80.18 362 40.28" opacity="0.15"/>
+<path d="M-2 52.06 C61.2 41.2 88.2 121.8 147.6 86.8 S223.2 137.67 270 62.05 S334.8 84.96 362 41.81" opacity="0.14"/>
+<path d="M-2 53.17 C61.2 46.09 88.2 115.49 147.6 85.84 S223.2 138.17 270 60.21 S334.8 89.74 362 43.34" opacity="0.12"/>
+<path d="M-2 54.28 C61.2 50.99 88.2 109.17 147.6 84.88 S223.2 138.67 270 58.37 S334.8 94.52 362 44.87" opacity="0.1"/>
+<path d="M-2 55.39 C61.2 55.89 88.2 102.86 147.6 83.93 S223.2 139.16 270 56.54 S334.8 99.3 362 46.4" opacity="0.09"/>
+<path d="M-2 56.5 C61.2 60.78 88.2 96.55 147.6 82.97 S223.2 139.66 270 54.7 S334.8 104.09 362 47.93" opacity="0.08"/>
+<path d="M-2 57.61 C61.2 65.68 88.2 90.24 147.6 82.01 S223.2 140.16 270 52.87 S334.8 108.87 362 49.46" opacity="0.08"/>
+<path d="M-2 58.72 C61.2 70.58 88.2 83.93 147.6 81.06 S223.2 140.66 270 51.03 S334.8 113.65 362 50.99" opacity="0.09"/>
+<path d="M-2 59.83 C61.2 75.47 88.2 77.62 147.6 80.1 S223.2 141.15 270 49.19 S334.8 118.43 362 52.52" opacity="0.1"/>
+<path d="M-2 60.94 C61.2 80.37 88.2 71.3 147.6 79.15 S223.2 141.65 270 47.36 S334.8 123.21 362 54.05" opacity="0.12"/>
+<path d="M-2 62.05 C61.2 85.27 88.2 64.99 147.6 78.19 S223.2 142.15 270 45.52 S334.8 127.99 362 55.58" opacity="0.14"/>
+<path d="M-2 63.16 C61.2 90.16 88.2 58.68 147.6 77.23 S223.2 142.64 270 43.68 S334.8 132.78 362 57.11" opacity="0.15"/>
+<path d="M-2 64.26 C61.2 95.06 88.2 52.37 147.6 76.28 S223.2 143.14 270 41.85 S334.8 137.56 362 58.64" opacity="0.17"/>
+<path d="M-2 65.37 C61.2 99.95 88.2 46.06 147.6 75.32 S223.2 143.64 270 40.01 S334.8 142.34 362 60.17" opacity="0.18"/>
+<path d="M-2 66.48 C61.2 104.85 88.2 39.74 147.6 74.36 S223.2 144.14 270 38.18 S334.8 147.12 362 61.7" opacity="0.19"/>
+<path d="M-2 67.59 C61.2 109.75 88.2 33.43 147.6 73.41 S223.2 144.63 270 36.34 S334.8 151.9 362 63.23" opacity="0.2"/>
+    <path class="stream" d="M-2 52.06 C61.2 41.2 88.2 121.8 147.6 86.8 S223.2 137.67 270 62.05 S334.8 84.96 362 41.81" pathLength="100" stroke="#98e0ff" stroke-width="1.45" opacity="0" stroke-dasharray="11 115"/>
+    <path class="stream" d="M-2 64.26 C61.2 95.06 88.2 52.37 147.6 76.28 S223.2 143.14 270 41.85 S334.8 137.56 362 58.64" pathLength="100" stroke="#c4f4ff" stroke-width="1.1" opacity="0" stroke-dasharray="4 122"/>
+  </g>
+  <rect width="360" height="212" fill="url(#mesh)" mask="url(#fade)" opacity=".29"/>
+  <g transform="translate(0 141)">
+    <path stroke="#6facd0" d="M0 0H360"/>
+    <g class="beam" opacity="0"><ellipse rx="56" ry="44" fill="url(#aura)"/><path d="M-88 0H0" stroke="url(#ray)" stroke-width="3.4"/><circle r="3" fill="#f6feff"/></g>
+  </g>
+  <g transform="translate(29 141)">
+      <ellipse rx="34.02" ry="27.36" fill="url(#aura)" opacity=".74"/>
+      <ellipse class="ring" style="animation-delay:745ms" rx="24.23" ry="15.84" stroke="#87dcff" stroke-width="1.1" fill="none" opacity="0"/>
+      <g transform="scale(0.47 0.72)">
+        <path d="M-49 2 0-17 49 2 0 21Z" fill="#081626" stroke="#548cab" stroke-width="1"/>
+        <path d="M-41 2 0-14 41 2 0 18Z" fill="none" stroke="#93dfff" stroke-width=".75"/>
+        <g transform="translate(0 0)">
+        <g class="block" style="animation-delay:595ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:815ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+<g transform="translate(0 -21)">
+        <g class="block" style="animation-delay:671ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:891ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+<g transform="translate(0 -42)">
+        <g class="block" style="animation-delay:747ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:967ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+<g transform="translate(0 -63)">
+        <g class="block" style="animation-delay:823ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:1043ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+<g transform="translate(0 -84)">
+        <g class="block" style="animation-delay:899ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:1119ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+<g transform="translate(0 -105)">
+        <g class="block" style="animation-delay:975ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:1195ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+      </g>
+      <g transform="translate(0 -112.92)">
+        <path d="M0 4V10" stroke="#8dcbed" stroke-width="1" />
+        <g class="readout" style="animation-delay:1271ms">
+          <text fill="#daf5ff" font-size="17" font-weight="600">6</text>
+        </g>
+      </g>
+      <path stroke="#5287ab" d="M0 17v4"/>
+      <text y="38" font-size="16" fill="#ebfaff">01</text><text y="55" font-size="11.5" letter-spacing=".65" fill="#a0cce3">OCT</text>
+    </g>
+<g transform="translate(79.33 141)">
+      <ellipse rx="34.02" ry="27.36" fill="url(#aura)" opacity=".74"/>
+      <ellipse class="ring" style="animation-delay:1127ms" rx="24.23" ry="15.84" stroke="#87dcff" stroke-width="1.1" fill="none" opacity="0"/>
+      <g transform="scale(0.47 0.72)">
+        <path d="M-49 2 0-17 49 2 0 21Z" fill="#081626" stroke="#548cab" stroke-width="1"/>
+        <path d="M-41 2 0-14 41 2 0 18Z" fill="none" stroke="#93dfff" stroke-width=".75"/>
+        <g transform="translate(0 0)">
+        <g class="block" style="animation-delay:977ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:1197ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+      </g>
+      <g transform="translate(0 -37.32)">
+        <path d="M0 4V10" stroke="#8dcbed" stroke-width="1" />
+        <g class="readout" style="animation-delay:1273ms">
+          <text fill="#daf5ff" font-size="17" font-weight="600">1</text>
+        </g>
+      </g>
+      <path stroke="#5287ab" d="M0 17v4"/>
+      <text y="38" font-size="16" fill="#ebfaff">03</text><text y="55" font-size="11.5" letter-spacing=".65" fill="#a0cce3">OCT</text>
+    </g>
+<g transform="translate(129.67 141)">
+      <ellipse rx="34.02" ry="27.36" fill="url(#aura)" opacity=".74"/>
+      <ellipse class="ring" style="animation-delay:1508ms" rx="24.23" ry="15.84" stroke="#87dcff" stroke-width="1.1" fill="none" opacity="0"/>
+      <g transform="scale(0.47 0.72)">
+        <path d="M-49 2 0-17 49 2 0 21Z" fill="#081626" stroke="#548cab" stroke-width="1"/>
+        <path d="M-41 2 0-14 41 2 0 18Z" fill="none" stroke="#93dfff" stroke-width=".75"/>
+        <g transform="translate(0 0)">
+        <g class="block" style="animation-delay:1358ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:1578ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+      </g>
+      <g transform="translate(0 -37.32)">
+        <path d="M0 4V10" stroke="#8dcbed" stroke-width="1" />
+        <g class="readout" style="animation-delay:1654ms">
+          <text fill="#daf5ff" font-size="17" font-weight="600">1</text>
+        </g>
+      </g>
+      <path stroke="#5287ab" d="M0 17v4"/>
+      <text y="38" font-size="16" fill="#ebfaff">03</text><text y="55" font-size="11.5" letter-spacing=".65" fill="#a0cce3">NOV</text>
+    </g>
+<g transform="translate(180 141)">
+      <ellipse rx="34.02" ry="27.36" fill="url(#aura)" opacity=".74"/>
+      <ellipse class="ring" style="animation-delay:1890ms" rx="24.23" ry="15.84" stroke="#87dcff" stroke-width="1.1" fill="none" opacity="0"/>
+      <g transform="scale(0.47 0.72)">
+        <path d="M-49 2 0-17 49 2 0 21Z" fill="#081626" stroke="#548cab" stroke-width="1"/>
+        <path d="M-41 2 0-14 41 2 0 18Z" fill="none" stroke="#93dfff" stroke-width=".75"/>
+        <g transform="translate(0 0)">
+        <g class="block" style="animation-delay:1740ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:1960ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+<g transform="translate(0 -21)">
+        <g class="block" style="animation-delay:1816ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:2036ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+<g transform="translate(0 -42)">
+        <g class="block" style="animation-delay:1892ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:2112ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+<g transform="translate(0 -63)">
+        <g class="block" style="animation-delay:1968ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:2188ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+<g transform="translate(0 -84)">
+        <g class="block" style="animation-delay:2044ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:2264ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+      </g>
+      <g transform="translate(0 -97.8)">
+        <path d="M0 4V10" stroke="#8dcbed" stroke-width="1" />
+        <g class="readout" style="animation-delay:2340ms">
+          <text fill="#daf5ff" font-size="17" font-weight="600">5</text>
+        </g>
+      </g>
+      <path stroke="#5287ab" d="M0 17v4"/>
+      <text y="38" font-size="16" fill="#ebfaff">11</text><text y="55" font-size="11.5" letter-spacing=".65" fill="#a0cce3">NOV</text>
+    </g>
+<g transform="translate(230.33 141)">
+      <ellipse rx="34.02" ry="27.36" fill="url(#aura)" opacity=".74"/>
+      <ellipse class="ring" style="animation-delay:2272ms" rx="24.23" ry="15.84" stroke="#87dcff" stroke-width="1.1" fill="none" opacity="0"/>
+      <g transform="scale(0.47 0.72)">
+        <path d="M-49 2 0-17 49 2 0 21Z" fill="#081626" stroke="#548cab" stroke-width="1"/>
+        <path d="M-41 2 0-14 41 2 0 18Z" fill="none" stroke="#93dfff" stroke-width=".75"/>
+        <g transform="translate(0 0)">
+        <g class="block" style="animation-delay:2122ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:2342ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+      </g>
+      <g transform="translate(0 -37.32)">
+        <path d="M0 4V10" stroke="#8dcbed" stroke-width="1" />
+        <g class="readout" style="animation-delay:2418ms">
+          <text fill="#daf5ff" font-size="17" font-weight="600">1</text>
+        </g>
+      </g>
+      <path stroke="#5287ab" d="M0 17v4"/>
+      <text y="38" font-size="16" fill="#ebfaff">09</text><text y="55" font-size="11.5" letter-spacing=".65" fill="#a0cce3">DEC</text>
+    </g>
+<g transform="translate(280.67 141)">
+      <ellipse rx="34.02" ry="27.36" fill="url(#aura)" opacity=".74"/>
+      <ellipse class="ring" style="animation-delay:2653ms" rx="24.23" ry="15.84" stroke="#87dcff" stroke-width="1.1" fill="none" opacity="0"/>
+      <g transform="scale(0.47 0.72)">
+        <path d="M-49 2 0-17 49 2 0 21Z" fill="#081626" stroke="#548cab" stroke-width="1"/>
+        <path d="M-41 2 0-14 41 2 0 18Z" fill="none" stroke="#93dfff" stroke-width=".75"/>
+        <g transform="translate(0 0)">
+        <g class="block" style="animation-delay:2503ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:2723ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+      </g>
+      <g transform="translate(0 -37.32)">
+        <path d="M0 4V10" stroke="#8dcbed" stroke-width="1" />
+        <g class="readout" style="animation-delay:2799ms">
+          <text fill="#daf5ff" font-size="17" font-weight="600">1</text>
+        </g>
+      </g>
+      <path stroke="#5287ab" d="M0 17v4"/>
+      <text y="38" font-size="16" fill="#ebfaff">14</text><text y="55" font-size="11.5" letter-spacing=".65" fill="#a0cce3">DEC</text>
+    </g>
+<g transform="translate(331 141)">
+      <ellipse rx="34.02" ry="27.36" fill="url(#aura)" opacity=".74"/>
+      <ellipse class="ring" style="animation-delay:3035ms" rx="24.23" ry="15.84" stroke="#87dcff" stroke-width="1.1" fill="none" opacity="0"/>
+      <g transform="scale(0.47 0.72)">
+        <path d="M-49 2 0-17 49 2 0 21Z" fill="#081626" stroke="#548cab" stroke-width="1"/>
+        <path d="M-41 2 0-14 41 2 0 18Z" fill="none" stroke="#93dfff" stroke-width=".75"/>
+        <g transform="translate(0 0)">
+        <g class="block" style="animation-delay:2885ms">
+          <use xlink:href="#ice"/>
+          <path class="glint" style="animation-delay:3105ms" d="M-37-17 0-31 37-17 0-3Z" fill="#d7faff" opacity="0"/>
+        </g>
+      </g>
+      </g>
+      <g transform="translate(0 -37.32)">
+        <path d="M0 4V10" stroke="#8dcbed" stroke-width="1" />
+        <g class="readout" style="animation-delay:3181ms">
+          <text fill="#daf5ff" font-size="17" font-weight="600">1</text>
+        </g>
+      </g>
+      <path stroke="#5287ab" d="M0 17v4"/>
+      <text y="38" font-size="16" fill="#ebfaff">15</text><text y="55" font-size="11.5" letter-spacing=".65" fill="#a0cce3">DEC</text>
+    </g>
+  <g fill="none" stroke="#76aaca" opacity=".55"><path transform="translate(12 12)" d="M-4 0H4M0-4V4"/><path transform="translate(348 12)" d="M-4 0H4M0-4V4"/><path transform="translate(12 200)" d="M-4 0H4M0-4V4"/><path transform="translate(348 200)" d="M-4 0H4M0-4V4"/></g>
+  <rect x=".5" y=".5" width="359" height="211" rx="11.5" fill="none" stroke="#427299" stroke-opacity=".6"/>
+</g>
+</svg>

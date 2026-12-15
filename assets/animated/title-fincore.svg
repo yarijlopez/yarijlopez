@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="148" height="35" viewBox="0 0 148 35" role="img" aria-label="FINCORE">
+  <title>FINCORE</title>
+  <style>
+    :root{--ink:#e7f4fc;--accent:#a5e2ff;--link:#a7dbff;--wire:#5c95be;--shine:#fbffff}
+    @media (prefers-color-scheme:light){
+      :root{--ink:#10263b;--accent:#145580;--link:#075788;--wire:#477b9f;--shine:#007a98}
+    }
+    .regular{color:var(--ink)} .accent{color:var(--accent)} .word{color:var(--link)}
+    .letter{fill:currentColor;stroke:currentColor;stroke-width:16;stroke-linejoin:round}
+    .ice,.trace{stroke:var(--accent)} .wire{stroke:var(--wire)} .dot{fill:var(--accent)}
+    .line{fill:none;stroke:var(--link);stroke-linecap:round;stroke-linejoin:round}
+    @media (prefers-reduced-motion:no-preference){
+      .letter{animation:polish 2.95s cubic-bezier(.32,0,.25,1) both}
+      .plate{animation:separate 4.55s ease-in-out}
+      .revolve{animation:orbit 4.8s cubic-bezier(.28,0,.2,1)}
+      .trace{animation:trace 2.3s ease-in-out 2}
+      .dot{animation:light 2.3s ease-in-out 2}
+      .arrow{animation:launch 2.25s ease-in-out 2}
+      .underline{animation:write 4.35s cubic-bezier(.32,.05,.25,.97)}
+    }
+    @keyframes polish{
+      0%{transform:translateY(2.3px);opacity:.88}
+      26%{transform:translateY(0);opacity:1}
+      44%{color:var(--shine)}
+      100%{transform:translateY(0);opacity:1}
+    }
+    @keyframes separate{0%,100%{transform:translateY(0)}42%{transform:translateY(-5px)}}
+    @keyframes orbit{from{transform:rotate(-108deg)}to{transform:rotate(0)}}
+    @keyframes trace{0%,100%{stroke-dasharray:54 54;stroke-dashoffset:0}52%{stroke-dasharray:9 5;stroke-dashoffset:-28}}
+    @keyframes light{0%,100%{opacity:1}40%{opacity:.48}}
+    @keyframes launch{0%,100%{transform:translate(0)}48%{transform:translate(3px,-3px)}}
+    @keyframes write{0%{stroke-dashoffset:105;opacity:.4}32%,60%{stroke-dashoffset:0;opacity:.8}95%,100%{stroke-dashoffset:-105;opacity:0}}
+    #still:target ~ g *{animation:none}
+  </style>
+  <defs>
+    <path id="g0-20" d="M769 536Q769 603 744 645Q719 687 664.5 707Q610 727 523 727L392 727L392 765L523 765Q610 765 664.5 782Q719 799 744 838.5Q769 878 769 945L809 945L809 536ZM1109 1500L1109 1090L1070 1090Q1070 1197 1039 1281Q1008 1365 938.5 1413Q869 1461 752 1461L433 1461L433 39L632 39L632 0L62 0L62 39L242 39L242 1461L62 1461L62 1500Z"/>
+    <path id="g0-23" d="M62 0L62 39L282 39L282 1461L62 1461L62 1500L712 1500L712 1461L472 1461L472 39L712 39L712 0Z"/>
+    <path id="g0-33" d="M308 1500L308 39L544 39L544 0L62 0L62 39L267 39L267 1461L62 1461L62 1500ZM1486 1500L1486 1461L1275 1461L1275 -20L1221 -20L279 1500L509 1500L1235 309L1235 1461L1004 1461L1004 1500Z"/>
+    <path id="g0-11" d="M790 -20Q587 -20 434 80Q281 180 196 354Q111 528 111 750Q111 973 196 1146.5Q281 1320 434 1420Q587 1520 790 1520Q890 1520 980.5 1485.5Q1071 1451 1139 1389L1243 1500L1278 1500L1278 1090L1238 1090Q1233 1207 1171.5 1293Q1110 1379 1014.5 1426Q919 1473 810 1473Q680 1473 589.5 1412Q499 1351 444.5 1247.5Q390 1144 365 1015Q340 886 340 750Q340 614 365 485Q390 356 444.5 252.5Q499 149 589.5 88Q680 27 810 27Q909 27 989.5 56.5Q1070 86 1129 138.5Q1188 191 1221 260.5Q1254 330 1258 410L1298 410L1298 0L1263 0L1168 118Q1100 54 1002.5 17Q905 -20 790 -20Z"/>
+    <path id="g0-35" d="M751 -20Q599 -20 480 39.5Q361 99 278.5 205Q196 311 153.5 450.5Q111 590 111 750Q111 910 156.5 1049.5Q202 1189 286 1295Q370 1401 488 1460.5Q606 1520 751 1520Q896 1520 1013.5 1460.5Q1131 1401 1215.5 1295Q1300 1189 1345 1049.5Q1390 910 1390 750Q1390 590 1347.5 450.5Q1305 311 1223 205Q1141 99 1022 39.5Q903 -20 751 -20ZM751 16Q882 16 962.5 78.5Q1043 141 1086.5 246.5Q1130 352 1145.5 483Q1161 614 1161 750Q1161 886 1142.5 1017Q1124 1148 1079 1253.5Q1034 1359 954 1421.5Q874 1484 751 1484Q628 1484 548 1421.5Q468 1359 422.5 1253.5Q377 1148 358.5 1017Q340 886 340 750Q340 614 356 483Q372 352 415 246.5Q458 141 539.5 78.5Q621 16 751 16Z"/>
+    <path id="g0-46" d="M422 754L422 777L722 777Q818 777 885.5 816.5Q953 856 988 932Q1023 1008 1023 1117Q1023 1226 988 1303Q953 1380 885.5 1420.5Q818 1461 722 1461L62 1461L62 1500L722 1500Q873 1500 985.5 1458.5Q1098 1417 1160 1332Q1222 1247 1222 1117Q1222 987 1164 907Q1106 827 994.5 790.5Q883 754 722 754ZM62 0L62 39L693 39L693 0ZM282 21L282 1473L472 1473L472 21ZM1212 -10Q1125 -10 1076.5 21.5Q1028 53 1006 106.5Q984 160 978.5 226.5Q973 293 972 364Q971 435 964 501.5Q957 568 933 621.5Q909 675 856.5 706.5Q804 738 712 738L422 738L422 759L752 759Q895 759 979.5 720Q1064 681 1107 616Q1150 551 1165 474Q1180 397 1181.5 320Q1183 243 1186.5 178Q1190 113 1208.5 74Q1227 35 1277 35Q1309 35 1333.5 41.5Q1358 48 1378 58L1392 21Q1368 8 1320 -1Q1272 -10 1212 -10Z"/>
+    <path id="g0-15" d="M62 0L62 39L242 39L242 1461L62 1461L62 1500L1129 1500L1129 1090L1090 1090Q1090 1197 1059.5 1281Q1029 1365 959.5 1413Q890 1461 773 1461L433 1461L433 39L752 39Q889 39 967 89Q1045 139 1077.5 231Q1110 323 1110 450L1149 450L1149 0ZM750 557Q750 624 724.5 668Q699 712 654 734Q609 756 552 756L385 756L385 795L552 795Q609 795 654 815Q699 835 724.5 877Q750 919 750 986L789 986L789 557Z"/>
+  </defs>
+  <g id="still"/>
+  <g>
+    <g class="line" stroke-width="1.7" transform="translate(128.71 11)">
+      <g class="arrow"><path d="M1 12 12 1M2.8 1H12v9.2"/></g>
+    </g>
+    <path class="line underline" d="M2 31H119.71" pathLength="100" stroke-dasharray="100 105" stroke-width="1.1" opacity="0"/>
+    <g class="letter word" style="animation-delay:0.1s"><use xlink:href="#g0-20" transform="translate(1 25) scale(0.0125 -0.0125)"/></g>
+    <g class="letter word" style="animation-delay:0.17s"><use xlink:href="#g0-23" transform="translate(16.76 25) scale(0.0125 -0.0125)"/></g>
+    <g class="letter word" style="animation-delay:0.24s"><use xlink:href="#g0-33" transform="translate(27.24 25) scale(0.0125 -0.0125)"/></g>
+    <g class="letter word" style="animation-delay:0.31s"><use xlink:href="#g0-11" transform="translate(47.38 25) scale(0.0125 -0.0125)"/></g>
+    <g class="letter word" style="animation-delay:0.38s"><use xlink:href="#g0-35" transform="translate(66.06 25) scale(0.0125 -0.0125)"/></g>
+    <g class="letter word" style="animation-delay:0.45s"><use xlink:href="#g0-46" transform="translate(85.61 25) scale(0.0125 -0.0125)"/></g>
+    <g class="letter word" style="animation-delay:0.52s"><use xlink:href="#g0-15" transform="translate(104.45 25) scale(0.0125 -0.0125)"/></g>
+  </g>
+</svg>

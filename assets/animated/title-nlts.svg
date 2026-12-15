@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="71" height="35" viewBox="0 0 71 35" role="img" aria-label="NLTS">
+  <title>NLTS</title>
+  <style>
+    :root{--ink:#e7f4fc;--accent:#a5e2ff;--link:#a7dbff;--wire:#5c95be;--shine:#fbffff}
+    @media (prefers-color-scheme:light){
+      :root{--ink:#10263b;--accent:#145580;--link:#075788;--wire:#477b9f;--shine:#007a98}
+    }
+    .regular{color:var(--ink)} .accent{color:var(--accent)} .word{color:var(--link)}
+    .letter{fill:currentColor;stroke:currentColor;stroke-width:16;stroke-linejoin:round}
+    .ice,.trace{stroke:var(--accent)} .wire{stroke:var(--wire)} .dot{fill:var(--accent)}
+    .line{fill:none;stroke:var(--link);stroke-linecap:round;stroke-linejoin:round}
+    @media (prefers-reduced-motion:no-preference){
+      .letter{animation:polish 2.95s cubic-bezier(.32,0,.25,1) both}
+      .plate{animation:separate 4.55s ease-in-out}
+      .revolve{animation:orbit 4.8s cubic-bezier(.28,0,.2,1)}
+      .trace{animation:trace 2.3s ease-in-out 2}
+      .dot{animation:light 2.3s ease-in-out 2}
+      .arrow{animation:launch 2.25s ease-in-out 2}
+      .underline{animation:write 4.35s cubic-bezier(.32,.05,.25,.97)}
+    }
+    @keyframes polish{
+      0%{transform:translateY(2.3px);opacity:.88}
+      26%{transform:translateY(0);opacity:1}
+      44%{color:var(--shine)}
+      100%{transform:translateY(0);opacity:1}
+    }
+    @keyframes separate{0%,100%{transform:translateY(0)}42%{transform:translateY(-5px)}}
+    @keyframes orbit{from{transform:rotate(-108deg)}to{transform:rotate(0)}}
+    @keyframes trace{0%,100%{stroke-dasharray:54 54;stroke-dashoffset:0}52%{stroke-dasharray:9 5;stroke-dashoffset:-28}}
+    @keyframes light{0%,100%{opacity:1}40%{opacity:.48}}
+    @keyframes launch{0%,100%{transform:translate(0)}48%{transform:translate(3px,-3px)}}
+    @keyframes write{0%{stroke-dashoffset:105;opacity:.4}32%,60%{stroke-dashoffset:0;opacity:.8}95%,100%{stroke-dashoffset:-105;opacity:0}}
+    #still:target ~ g *{animation:none}
+  </style>
+  <defs>
+    <path id="g0-33" d="M308 1500L308 39L544 39L544 0L62 0L62 39L267 39L267 1461L62 1461L62 1500ZM1486 1500L1486 1461L1275 1461L1275 -20L1221 -20L279 1500L509 1500L1235 309L1235 1461L1004 1461L1004 1500Z"/>
+    <path id="g0-30" d="M62 0L62 39L242 39L242 1461L62 1461L62 1500L612 1500L612 1461L433 1461L433 39L742 39Q860 39 931 67.5Q1002 96 1038.5 149.5Q1075 203 1087 279Q1099 355 1099 450L1139 450L1139 0Z"/>
+    <path id="g0-48" d="M359 0L359 39L579 39L579 1461L379 1461Q291 1461 236.5 1432.5Q182 1404 153 1350.5Q124 1297 113 1221Q102 1145 102 1050L62 1050L62 1500L1286 1500L1286 1050L1247 1050Q1247 1145 1236 1221Q1225 1297 1195.5 1350.5Q1166 1404 1111.5 1432.5Q1057 1461 969 1461L769 1461L769 39L989 39L989 0Z"/>
+    <path id="g0-47" d="M620 -29Q491 -29 397 11Q303 51 240 121L147 -20L113 -20L113 391L152 391Q168 309 203 240Q238 171 293.5 120Q349 69 425.5 40.5Q502 12 602 12Q708 12 785.5 48Q863 84 905 152.5Q947 221 947 320Q947 408 904 468.5Q861 529 789.5 573.5Q718 618 633 655.5Q548 693 463 734Q378 775 306.5 829.5Q235 884 192 961.5Q149 1039 149 1150Q149 1261 205 1344Q261 1427 355.5 1473.5Q450 1520 564 1520Q663 1520 746 1488.5Q829 1457 890 1393L983 1520L1016 1520L1016 1109L978 1109Q958 1234 903 1315.5Q848 1397 766 1436.5Q684 1476 583 1476Q440 1476 366.5 1408.5Q293 1341 293 1230Q293 1151 335.5 1096Q378 1041 448 999.5Q518 958 602 921Q686 884 770 841.5Q854 799 924 741Q994 683 1036.5 600.5Q1079 518 1079 400Q1079 270 1023 173.5Q967 77 864 24Q761 -29 620 -29Z"/>
+  </defs>
+  <g id="still"/>
+  <g>
+
+    <g class="letter word" style="animation-delay:0.1s"><use xlink:href="#g0-33" transform="translate(1 25) scale(0.0125 -0.0125)"/></g>
+    <g class="letter word" style="animation-delay:0.17s"><use xlink:href="#g0-30" transform="translate(21.14 25) scale(0.0125 -0.0125)"/></g>
+    <g class="letter word" style="animation-delay:0.24s"><use xlink:href="#g0-48" transform="translate(37.03 25) scale(0.0125 -0.0125)"/></g>
+    <g class="letter word" style="animation-delay:0.31s"><use xlink:href="#g0-47" transform="translate(54.66 25) scale(0.0125 -0.0125)"/></g>
+  </g>
+</svg>
